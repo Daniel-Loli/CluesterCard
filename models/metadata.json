@@ -1,0 +1,56 @@
+{
+  "features": [
+    "frecuencia_compras",
+    "trx_compras",
+    "monto_compras",
+    "ticket_promedio",
+    "prop_cuotas",
+    "monto_cash_advance",
+    "frecuencia_cash_advance",
+    "ratio_cash_advance",
+    "uso_linea",
+    "ratio_pago_minimo",
+    "pct_pago_total",
+    "actividad"
+  ],
+  "vars_log": [
+    "monto_compras",
+    "ticket_promedio",
+    "monto_cash_advance",
+    "ratio_pago_minimo"
+  ],
+  "k": 6,
+  "silhouette": 0.2826207862946216,
+  "perfiles": [
+    {
+      "cluster": 0,
+      "nombre": "Comprador cotidiano (financia saldo)",
+      "accion": "Compra con frecuencia y revuelve parte del saldo: núcleo rentable de la cartera. Ofrecer cuotas fijas y programas de fidelidad para sostener el uso sin deteriorar el riesgo."
+    },
+    {
+      "cluster": 1,
+      "nombre": "Dependiente de cash advance",
+      "accion": "Casi no compra, usa la tarjeta como fuente de efectivo: señal de estrés de liquidez. Ofrecer consolidación de deuda o préstamo personal a menor tasa antes de que caiga en mora."
+    },
+    {
+      "cluster": 2,
+      "nombre": "Transactor disciplinado",
+      "accion": "Compra seguido y paga el total: riesgo mínimo, ingreso por intercambio. Cross-sell de productos de inversión/ahorro y campañas de cuotas sin interés para elevar el ticket."
+    },
+    {
+      "cluster": 3,
+      "nombre": "Premium de alto valor",
+      "accion": "El segmento más valioso en facturación: retención prioritaria, beneficios exclusivos (cashback, salas VIP) y aumento proactivo de línea para capturar aún más gasto."
+    },
+    {
+      "cluster": 4,
+      "nombre": "Revolvente mixto de alto riesgo",
+      "accion": "Compra y retira efectivo con la línea muy utilizada: rentable en intereses pero con riesgo latente. Monitoreo de utilización, alertas tempranas de mora y plan de pagos estructurado."
+    },
+    {
+      "cluster": 5,
+      "nombre": "Inactivo / bajo engagement",
+      "accion": "Tarjeta sin uso: campaña de activación (bono por primera compra, recordatorio de beneficios) o evaluar el costo de mantener la línea abierta."
+    }
+  ]
+}

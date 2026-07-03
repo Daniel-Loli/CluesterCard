@@ -1,0 +1,9 @@
+# Dependencias mínimas de la API (lo que instala Render).
+# scikit-learn va FIJADO a la versión con la que se entrenaron los .pkl:
+# cargar un pickle con otra versión puede fallar o cambiar resultados.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+scikit-learn==1.7.2
+pandas>=2.0
+numpy>=1.24
+joblib>=1.3

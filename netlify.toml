@@ -1,0 +1,7 @@
+# Configuración de deploy en Netlify: compila el frontend desde /frontend.
+# La variable VITE_API_URL (URL de la API en Render) se define en el panel
+# de Netlify: Site settings -> Environment variables.
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Nota: models/ y data/ SÍ se versionan a propósito:
+# - models/*.pkl son los artefactos que la API carga en Render.
+# - data/raw es un dataset público pequeño y data/processed permite
+#   reproducir el dashboard sin correr el pipeline.

@@ -1,0 +1,10 @@
+# Infraestructura como código para Render: crea el servicio de la API
+# automáticamente al conectar el repositorio (Blueprint).
+services:
+  - type: web
+    name: clustercard-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r api/requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /salud
